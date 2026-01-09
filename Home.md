@@ -1,7 +1,7 @@
 `blox.api` is an asynchronous Python wrapper for Roblox Web and Open Cloud APIS.  
 It provides a convenient way to interact with Roblox APIs.
 
-### 📖 [Documentation](https://github.com/TychoTeam/blox.api-py/wiki) | [PyPI](https://pypi.org/project/blox.api) | [Supported Endpoints](https://github.com/TychoTeam/blox.api-py/blob/main/SUPPORTED.md)
+### 📖 [Reference](https://github.com/TychoTeam/blox.api-py/wiki/reference) | [PyPI](https://pypi.org/project/blox.api) | [Supported Endpoints](https://github.com/TychoTeam/blox.api-py/blob/main/SUPPORTED.md)
 
 ## Install Latest Release (`pip`)
 
